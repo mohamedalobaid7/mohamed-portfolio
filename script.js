@@ -133,6 +133,17 @@ const certificates = [
     description: 'Official concentration completion letter confirming successful completion of the Cyber Security track within the Computer Science bachelor degree.'
   },
   {
+    id: 'ibm-it-fundamentals',
+    type: 'Professional credential',
+    title: 'Information Technology Fundamentals',
+    issuer: 'IBM SkillsBuild',
+    date: '17 Nov 2026',
+    image: 'assets/certificates/ibm-it-fundamentals.webp.png',
+    alt: 'IBM SkillsBuild Information Technology Fundamentals certificate',
+    description: 'Completed an 11-hour IBM SkillsBuild course covering IT fundamentals, hardware, software, networking, cybersecurity, troubleshooting, and IT support.',
+    credentialUrl: 'https://www.credly.com/badges/6ee05a1d-2f41-4d3b-a372-e3b8c476ddff'
+  },
+  {
     id: 'honors',
     type: 'Academic achievement',
     title: 'First Class Honors',
