@@ -9,6 +9,21 @@
   <meta name="theme-color" content="#07111f" />
   <title>Mohamed Ahmed Alobaid | Portfolio</title>
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    #volunteering .volunteer-total { margin: 0 0 1.5rem; padding: 1.25rem; border: 1px solid currentColor; border-radius: 16px; }
+    #volunteering .volunteer-total strong { display: block; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.15; }
+    #volunteering .volunteer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 1rem; }
+    #volunteering .volunteer-card { overflow: hidden; border: 1px solid rgba(127,127,127,.35); border-radius: 16px; }
+    #volunteering .volunteer-preview { display: block; background: #e6f4f2; }
+    #volunteering .volunteer-preview img { display: block; width: 100%; height: auto; aspect-ratio: 1684 / 1274; object-fit: contain; }
+    #volunteering .volunteer-body { padding: 1rem; }
+    #volunteering .volunteer-body h3 { margin: .4rem 0; }
+    #volunteering .volunteer-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+    #volunteerViewer { max-width: min(95vw, 1100px); max-height: 95vh; padding: 1rem; border: 1px solid #657486; border-radius: 16px; background: #101b2b; color: white; overflow: auto; }
+    #volunteerViewer::backdrop { background: rgba(0,0,0,.8); }
+    #volunteerViewer img { display: block; width: 100%; height: auto; max-height: 75vh; object-fit: contain; }
+    #volunteerViewer .volunteer-actions { display:flex; justify-content:space-between; gap: .5rem; margin-top: .75rem; }
+  </style>
 </head>
 
 <body>
@@ -27,6 +42,7 @@
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#credentials">Credentials</a>
+        <a href="#volunteering">Volunteering</a>
         <a href="#contact">Contact</a>
       </div>
       <div class="nav-actions">
@@ -401,9 +417,62 @@
       </div>
     </section>
 
+    <section class="section shell" id="volunteering">
+      <div class="section-heading">
+        <span class="section-kicker">08 / Volunteering</span>
+        <h2>Volunteer Experience &amp; Certificates.</h2>
+      </div>
+      <div class="volunteer-total"><strong>255 Hours</strong><span>Officially documented volunteer hours · 3 certificates</span></div>
+      <p class="credentials-note">Certificates issued by the National Center for Nonprofit Sector Development through the National Volunteer Platform. Public previews hide personal identification numbers and verification QR codes. Originals are available on request.</p>
+      <div class="volunteer-grid">
+        <article class="volunteer-card">
+          <a class="volunteer-preview" href="assets/certificates/volunteer-200.webp" target="_blank" rel="noopener" data-volunteer-preview aria-label="View ASME KKU — Team Member certificate">
+            <img src="assets/certificates/volunteer-200.webp" alt="Redacted volunteering certificate for 200 hours" loading="lazy">
+          </a>
+          <div class="volunteer-body">
+            <span class="section-kicker">200 Volunteer Hours</span>
+            <h3>ASME KKU — Team Member</h3>
+            <p>1 Jun – 27 Sep 2024</p>
+            <div class="volunteer-actions">
+              <a class="btn small primary" href="assets/certificates/volunteer-200.webp" target="_blank" rel="noopener" data-volunteer-preview>View certificate ↗</a>
+              <a class="btn small secondary" href="assets/certificates/volunteer-200.webp" download>Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="volunteer-card">
+          <a class="volunteer-preview" href="assets/certificates/volunteer-25.webp" target="_blank" rel="noopener" data-volunteer-preview aria-label="View ASME KKU — Second-Year Team certificate">
+            <img src="assets/certificates/volunteer-25.webp" alt="Redacted volunteering certificate for 25 hours" loading="lazy">
+          </a>
+          <div class="volunteer-body">
+            <span class="section-kicker">25 Volunteer Hours</span>
+            <h3>ASME KKU — Second-Year Team</h3>
+            <p>1–15 Jun 2023</p>
+            <div class="volunteer-actions">
+              <a class="btn small primary" href="assets/certificates/volunteer-25.webp" target="_blank" rel="noopener" data-volunteer-preview>View certificate ↗</a>
+              <a class="btn small secondary" href="assets/certificates/volunteer-25.webp" download>Download</a>
+            </div>
+          </div>
+        </article>
+        <article class="volunteer-card">
+          <a class="volunteer-preview" href="assets/certificates/volunteer-30.webp" target="_blank" rel="noopener" data-volunteer-preview aria-label="View KKU Graduation Ceremony — 26th Cohort certificate">
+            <img src="assets/certificates/volunteer-30.webp" alt="Redacted volunteering certificate for 30 hours" loading="lazy">
+          </a>
+          <div class="volunteer-body">
+            <span class="section-kicker">30 Volunteer Hours</span>
+            <h3>KKU Graduation Ceremony — 26th Cohort</h3>
+            <p>1–6 May 2024</p>
+            <div class="volunteer-actions">
+              <a class="btn small primary" href="assets/certificates/volunteer-30.webp" target="_blank" rel="noopener" data-volunteer-preview>View certificate ↗</a>
+              <a class="btn small secondary" href="assets/certificates/volunteer-30.webp" download>Download</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="section shell contact reveal" id="contact">
       <div class="contact-card">
-        <div><span class="section-kicker">08 / Contact</span>
+        <div><span class="section-kicker">09 / Contact</span>
           <h2>Let’s connect.</h2>
           <p>I’m open to entry-level opportunities where I can contribute, learn, and grow across software, IT, data, or
             cybersecurity.</p>
@@ -481,7 +550,28 @@
     </div>
   </dialog>
 
+  <dialog id="volunteerViewer" aria-label="Volunteering certificate preview">
+    <img id="volunteerViewerImage" alt="Redacted volunteering certificate">
+    <div class="volunteer-actions">
+      <a class="btn small secondary" id="volunteerFullImage" target="_blank" rel="noopener">Open full image ↗</a>
+      <form method="dialog"><button class="btn small secondary" type="submit">Close</button></form>
+    </div>
+  </dialog>
   <script src="script.js"></script>
+  <script>
+    (() => {
+      const viewer = document.getElementById('volunteerViewer');
+      document.querySelectorAll('[data-volunteer-preview]').forEach(link => {
+        link.addEventListener('click', event => {
+          if (typeof viewer.showModal !== 'function' || event.ctrlKey || event.metaKey || event.shiftKey) return;
+          event.preventDefault();
+          document.getElementById('volunteerViewerImage').src = link.href;
+          document.getElementById('volunteerFullImage').href = link.href;
+          viewer.showModal();
+        });
+      });
+    })();
+  </script>
 </body>
 
 </html>
