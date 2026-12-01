@@ -23,6 +23,14 @@
     #volunteerViewer::backdrop { background: rgba(0,0,0,.8); }
     #volunteerViewer img { display: block; width: 100%; height: auto; max-height: 75vh; object-fit: contain; }
     #volunteerViewer .volunteer-actions { display:flex; justify-content:space-between; gap: .5rem; margin-top: .75rem; }
+      #focusRotator[hidden], #heroFocusLabel[hidden], #skillEvidence[hidden], .inline-skill-evidence[hidden] { display: none !important; }
+    .inline-skill-evidence { margin-top: 1rem; padding-top: .85rem; border-top: 1px solid rgba(127,127,127,.35); }
+    .inline-skill-evidence p { margin: .4rem 0 .75rem; line-height: 1.55; }
+    #skills .skill-card { cursor: pointer; }
+    #skills .skill-card::after { content: none !important; }
+    #skills .skill-evidence-trigger { display: block; margin-top: 1rem; font: inherit; font-weight: 600; font-size: .9rem; color: inherit; background: transparent; border: 0; padding: .25rem 0; cursor: pointer; text-align: left; }
+    #skills .skill-evidence-trigger:focus-visible { outline: 2px solid #52b9b0; outline-offset: 4px; }
+    #skills .skill-card[aria-expanded="true"] { border-color: #52b9b0; }
   </style>
 </head>
 
@@ -72,8 +80,7 @@
         <p class="hero-lede">Building practical solutions across <strong>software development</strong>,
           <strong>data</strong>, <strong>IT</strong>, and <strong>cybersecurity</strong>.
         </p>
-        <div class="focus-rotator" aria-label="Areas of interest"><span>Currently exploring</span><strong
-            id="focusRotator">Software Development</strong></div>
+        <div class="focus-rotator" aria-label="Areas of interest"><span>Areas of interest</span><strong>Technology, Systems &amp; Data</strong><strong id="focusRotator" hidden>Technology, Systems &amp; Data</strong></div>
         <div class="hero-actions">
           <a class="btn primary" href="#projects">View projects</a>
           <a class="btn secondary" href="assets/Mohamed-Ahmed-Alobaid-CV.pdf" target="_blank" rel="noopener">View CV</a>
@@ -96,8 +103,8 @@
           <div class="stat"><span class="stat-value">Saudi Arabia</span><span class="stat-label">Location</span></div>
         </div>
         <div class="focus-card">
-          <span>Current focus</span>
-          <strong id="heroFocusLabel">Software · IT · Data · Cybersecurity</strong>
+          <span>Professional focus</span>
+          <strong>Technology, Systems &amp; Data</strong><strong id="heroFocusLabel" hidden>Technology, Systems &amp; Data</strong>
         </div>
       </aside>
     </section>
@@ -179,14 +186,24 @@
           <div class="chips"><span>Computer Networks</span><span>TCP/IP</span><span>Log Analysis</span><span>Incident
               Response</span><span>IDS Fundamentals</span><span>Digital Forensics</span><span>Cryptography</span></div>
         </article>
-        <article class="skill-card" data-skill="tools" tabindex="0" role="button" aria-label="Show evidence for tools">
-          <h3>Tools</h3>
-          <div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Jupyter
-              Notebook</span><span>MATLAB</span><span>Wireshark</span><span>Snort</span><span>Autopsy</span><span>FTK
-              Imager</span><span>VMware</span></div>
+        <article class="skill-card" data-skill="tools" tabindex="0" role="button" aria-label="Show evidence for Development &amp; Version Control">
+          <h3>Development &amp; Version Control</h3>
+          <div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Vercel</span></div>
+        </article>
+        <article class="skill-card" data-tool-group="analytics-tools" tabindex="0" role="button" aria-label="Show evidence for Data &amp; Analytics Tools">
+          <h3>Data &amp; Analytics Tools</h3>
+          <div class="chips"><span>Jupyter Notebook</span><span>MATLAB</span><span>SQLite</span></div>
+        </article>
+        <article class="skill-card" data-tool-group="it-tools" tabindex="0" role="button" aria-label="Show evidence for IT &amp; Productivity">
+          <h3>IT &amp; Productivity</h3>
+          <div class="chips"><span>VMware</span><span>Notion</span></div>
+        </article>
+        <article class="skill-card" data-tool-group="security-tools" tabindex="0" role="button" aria-label="Show evidence for Security &amp; Digital Forensics">
+          <h3>Security &amp; Digital Forensics</h3>
+          <div class="chips"><span>Wireshark</span><span>Snort</span><span>Autopsy</span><span>FTK Imager</span></div>
         </article>
       </div>
-      <div class="skill-evidence" id="skillEvidence" aria-live="polite">
+      <div class="skill-evidence" id="skillEvidence" aria-live="polite" hidden>
         <div><span class="focus-overline">Interactive skill evidence</span>
           <h3 id="skillEvidenceTitle">Programming & Web</h3>
         </div>
@@ -557,6 +574,63 @@
       <form method="dialog"><button class="btn small secondary" type="submit">Close</button></form>
     </div>
   </dialog>
+  <script>
+(() => {
+  const grid = document.querySelector('#skills .skill-grid');
+  if (!grid) return;
+  const evidence = {
+    programming: ['Built a React.js interface connected to a Python/Flask REST API and SQLite database. Developed a Flask-based Security Log Analyzer during the EVC internship.', '#projects', 'View related projects'],
+    data: ['Extracted features from executable files and evaluated Random Forest, SVM and Decision Tree models using five-fold cross-validation. Random Forest achieved 99.45% accuracy.', '#projects', 'View machine learning project'],
+    security: ['Analyzed logs and network traffic, configured and tested Snort IDS rules for ICMP and FTP, and used FTK Imager and Autopsy during the EVC internship.', '#experience', 'View internship experience'],
+    tools: ['Project repositories demonstrate GitHub-based development work. This portfolio is published through Vercel.', '#projects', 'View development projects'],
+    'analytics-tools': ['The graduation project integrates SQLite with a machine learning workflow. Jupyter Notebook and MATLAB are listed among my technical tools.', '#projects', 'View data and ML project'],
+    'it-tools': ['Used Notion to prepare participant certificates for ASME KKU activities. VMware is part of my IT toolset.', '#volunteering', 'View volunteer experience'],
+    'security-tools': ['Used Wireshark, Snort, FTK Imager and Autopsy during the EVC internship for traffic analysis, IDS rules and file examination.', '#experience', 'View internship evidence']
+  };
+  const cards = [...grid.querySelectorAll('.skill-card[data-skill], .skill-card[data-tool-group]')];
+  cards.forEach(card => {
+    const key = card.dataset.skill || card.dataset.toolGroup;
+    const entry = evidence[key];
+    if (!entry) return;
+    const panel = document.createElement('div');
+    panel.className = 'inline-skill-evidence';
+    panel.id = 'evidence-' + key;
+    panel.hidden = true;
+    const trigger = document.createElement('span');
+    trigger.className = 'skill-evidence-trigger';
+    trigger.textContent = 'Tap to see evidence →';
+    card.append(trigger);
+    const label = document.createElement('strong'); label.textContent = 'Practical evidence';
+    const text = document.createElement('p'); text.textContent = entry[0];
+    const link = document.createElement('a'); link.className = 'text-link'; link.href = entry[1]; link.textContent = entry[2] + ' →';
+    panel.append(label, text, link); card.append(panel);
+    card.setAttribute('aria-expanded', 'false'); card.setAttribute('aria-controls', panel.id);
+  });
+  function toggle(card) {
+    const panel = card.querySelector('.inline-skill-evidence');
+    if (!panel) return;
+    const open = panel.hidden;
+    cards.forEach(c => {
+      const p = c.querySelector('.inline-skill-evidence');
+      if (p) p.hidden = true;
+      c.setAttribute('aria-expanded', 'false'); c.classList.remove('active');
+      const t = c.querySelector('.skill-evidence-trigger'); if (t) t.textContent = 'Tap to see evidence →';
+    });
+    if (open) { panel.hidden = false; card.setAttribute('aria-expanded', 'true'); card.classList.add('active'); card.querySelector('.skill-evidence-trigger').textContent = 'Hide evidence ↑'; }
+  }
+  grid.addEventListener('click', event => {
+    const card = event.target.closest('.skill-card');
+    if (!card) return;
+    if (event.target.closest('a')) { event.stopPropagation(); return; }
+    event.stopImmediatePropagation(); toggle(card);
+  }, true);
+  grid.addEventListener('keydown', event => {
+    const card = event.target.closest('.skill-card');
+    if (!card || event.target !== card || !['Enter', ' '].includes(event.key)) return;
+    event.preventDefault(); event.stopImmediatePropagation(); toggle(card);
+  }, true);
+})();
+</script>
   <script src="script.js"></script>
   <script>
     (() => {
