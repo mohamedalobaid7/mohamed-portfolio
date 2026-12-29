@@ -334,3 +334,51 @@ button.architecture-node:hover,button.architecture-node:focus-visible,button.arc
   .focus-story,.focus-evidence { padding:20px; }
   .skill-evidence { padding:18px; }
 }
+
+/* NexusIT: full-width featured project, preserving the existing theme. */
+.nexusit-card {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  border-color: color-mix(in srgb, var(--accent) 26%, var(--line));
+  scroll-margin-top: 96px;
+}
+#ransomware-project, #security-log-project { scroll-margin-top: 96px; }
+.nexusit-gallery {
+  display: flex; flex-direction: column; justify-content: center; gap: 16px;
+  min-width: 0; padding: 24px;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--card-solid) 88%, var(--accent) 12%), var(--bg-soft));
+  border-right: 1px solid var(--line);
+}
+.nexusit-shot {
+  margin: 0; border: 1px solid var(--line); background: var(--card-solid);
+  border-radius: 15px; overflow: hidden;
+}
+.nexusit-shot > a { display: block; }
+.nexusit-shot img { display: block; width: 100%; height: auto; background: #f5f7fa; }
+.nexusit-shot figcaption {
+  padding: 10px 12px; color: var(--muted); font-size: 12px;
+  display: flex; gap: 8px; justify-content: space-between; align-items: center; flex-wrap: wrap;
+}
+.nexusit-shot figcaption a { color: var(--accent); font-size: 11px; font-weight: 650; }
+.nexusit-shot a:focus-visible, .nexusit-details summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+.nexusit-content { min-width: 0; }
+.nexusit-content h3 { font-size: clamp(24px, 2.4vw, 30px); }
+.nexusit-metrics.metric-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 17px 0; }
+.nexusit-performance { display: grid; gap: 3px; margin-top: 16px; padding: 13px 14px; border: 1px solid var(--line); border-radius: 13px; background: var(--accent-soft); }
+.nexusit-performance strong { color: var(--accent); font-size: 18px; }
+.nexusit-performance span { color: var(--muted); font-size: 12px; }
+.nexusit-details { margin-top: 16px; border-bottom: 1px solid var(--line); }
+.nexusit-details summary { cursor: pointer; padding: 12px 0; color: var(--text); font-size: 13px; font-weight: 700; }
+.nexusit-details-body p { font-size: 13px; margin: 0 0 9px; }
+.nexusit-content .nexusit-demo-note { margin: 10px 0 0; font-size: 12px; }
+.nexusit-content .project-actions { flex-wrap: wrap; }
+@media (max-width: 900px) {
+  .nexusit-card { grid-template-columns: minmax(0, 1fr); }
+  .nexusit-gallery { border-right: 0; border-bottom: 1px solid var(--line); padding: 18px; }
+}
+@media (max-width: 560px) {
+  .nexusit-gallery { padding: 12px; gap: 12px; }
+  .nexusit-metrics.metric-strip { gap: 6px; }
+  .nexusit-card .project-meta { flex-wrap: wrap; }
+}

@@ -254,11 +254,12 @@ document.addEventListener('keydown', e => {
 const focusProfiles = {
   software: {
     overline: 'Software Development',
-    title: 'Full-stack foundations with a working end-to-end project.',
-    description: 'Built a React/TypeScript interface connected to a Python/Flask REST API, SQLite persistence, and a machine-learning engine in the graduation project.',
-    skills: ['React.js', 'TypeScript', 'Python', 'Flask', 'REST APIs', 'SQLite', 'Git/GitHub'],
+    title: 'Full-stack applications, from design to deployment.',
+    description: 'Built NexusIT with React, TypeScript, FastAPI and PostgreSQL, deployed a public demo with Docker, and developed a separate full-stack ransomware analysis application using React and Flask.',
+    skills: ['React.js', 'TypeScript', 'Python', 'FastAPI', 'Flask', 'REST APIs', 'PostgreSQL', 'SQLite', 'Docker', 'GitHub Actions'],
     hero: 'Software Development',
     evidence: [
+      ['NexusIT', 'Bilingual React UI, FastAPI backend, PostgreSQL, Docker, and automated CI with a deployed public demo.'],
       ['Graduation project', 'Client-server web application with a React frontend and Flask backend.'],
       ['Backend integration', 'REST API endpoints connect file analysis, scan history, health, training, and registration flows.'],
       ['Working product', 'The project includes dashboard, file analysis, alerts, scan logs, training, and settings interfaces.']
@@ -266,11 +267,12 @@ const focusProfiles = {
   },
   it: {
     overline: 'IT & Systems',
-    title: 'Hands-on work with networks, logs, operating systems, and technical troubleshooting.',
-    description: 'My internship and coursework gave me practical exposure to system and network logs, packet analysis, TCP/IP fundamentals, virtual environments, and security monitoring.',
-    skills: ['Operating Systems', 'Computer Networks', 'TCP/IP', 'VMware', 'Wireshark', 'Log Analysis', 'Troubleshooting'],
+    title: 'IT service delivery, systems, and technical troubleshooting.',
+    description: 'NexusIT models enterprise service desk workflows, SLA tracking, asset inventory and procurement. My internship and coursework added practical exposure to networks, logs and virtual environments.',
+    skills: ['ITSM', 'SLA Management', 'IT Support', 'Asset Management', 'Operating Systems', 'Computer Networks', 'TCP/IP', 'VMware', 'Troubleshooting'],
     hero: 'IT & Systems',
     evidence: [
+      ['NexusIT service desk', 'Created a simulated ticket lifecycle, service catalog, role-scoped inventory and procurement workflows.'],
       ['Network analysis', 'Analyzed packet captures and network traffic with Wireshark during the EVC internship.'],
       ['System visibility', 'Reviewed system logs and security alerts to identify unusual activity.'],
       ['Virtual labs', 'Worked in virtual lab environments while testing IDS rules and analysis workflows.']
@@ -278,11 +280,12 @@ const focusProfiles = {
   },
   data: {
     overline: 'Data & Machine Learning',
-    title: 'Applied machine learning with measurable model evaluation.',
-    description: 'The graduation project included data preprocessing, feature selection, model training, comparison, and 5-fold stratified cross-validation across multiple classifiers.',
-    skills: ['Data Processing', 'Feature Selection', 'Random Forest', 'SVM', 'Decision Tree', '5-Fold CV', 'Model Evaluation'],
+    title: 'Operational analytics and measurable machine learning.',
+    description: 'Built operational dashboards and Power BI reports for NexusIT on synthetic PostgreSQL data. My graduation project applied preprocessing, feature selection, model comparison and five-fold cross-validation.',
+    skills: ['SQL', 'PostgreSQL', 'Power BI', 'DAX', 'Power Query', 'Data Processing', 'Feature Selection', 'Random Forest', 'SVM', 'Decision Tree', 'Model Evaluation'],
     hero: 'Data & Machine Learning',
     evidence: [
+      ['NexusIT analytics', 'Operational and financial reporting on 500 synthetic employees, 1,500 tickets and 850 assets, alongside a six-page Power BI report.'],
       ['Model comparison', 'Random Forest, SVM, and Decision Tree were trained and evaluated on the same problem.'],
       ['Validation', 'Random Forest achieved 99.45% accuracy with 5-fold stratified cross-validation.'],
       ['Feature pipeline', 'The project included cleaning, normalization, encoding, and feature selection before training.']
@@ -291,10 +294,11 @@ const focusProfiles = {
   security: {
     overline: 'Cybersecurity',
     title: 'Security analysis backed by internship work and a security-focused graduation project.',
-    description: 'Experience includes IDS alert review, packet and log analysis, Snort rules, digital forensics tools, and a ransomware-detection platform that combines static analysis with machine learning.',
-    skills: ['Snort', 'Wireshark', 'IDS', 'Incident Response', 'Log Analysis', 'FTK Imager', 'Autopsy', 'Ransomware Analysis'],
+    description: 'Experience includes scoped application access and audit trails in NexusIT, IDS alert review, packet and log analysis, digital forensics, and ransomware detection using static analysis and machine learning.',
+    skills: ['RBAC', 'Audit Logging', 'Snort', 'Wireshark', 'IDS', 'Incident Response', 'Log Analysis', 'FTK Imager', 'Autopsy', 'Ransomware Analysis'],
     hero: 'Cybersecurity',
     evidence: [
+      ['NexusIT security', 'Role-based, scoped access controls, session protection, audit trail and restricted public preview.'],
       ['EVC internship', 'Configured and tested Snort IDS rules and reviewed generated alerts.'],
       ['Digital forensics', 'Used FTK Imager and Autopsy for file examination and recovery tasks.'],
       ['Ransomware project', 'Four-layer file analysis combines signature matching, entropy, PE parsing, and ML prediction.']
@@ -359,15 +363,15 @@ renderFocus('software');
 const skillEvidenceMap = {
   programming: {
     title: 'Programming & Web',
-    text: 'Used React.js/TypeScript on the client side and Python/Flask on the server side of the ransomware-detection project, connected through REST APIs with SQLite persistence.',
-    href: '#projects',
-    label: 'See the full-stack project →'
+    text: 'NexusIT uses React, TypeScript, FastAPI and PostgreSQL. The ransomware-detection project uses React, Flask and SQLite.',
+    href: '#nexusit-project',
+    label: 'See NexusIT →'
   },
   data: {
     title: 'Data & Machine Learning',
-    text: 'Applied preprocessing, feature selection, model training, and evaluation across Random Forest, SVM, and Decision Tree with 5-fold stratified cross-validation.',
-    href: '#projects',
-    label: 'See model results →'
+    text: 'NexusIT provides SQL-based operational analytics and Power BI reporting. The graduation project evaluated multiple ML models with five-fold cross-validation.',
+    href: '#nexusit-project',
+    label: 'See analytics evidence →'
   },
   security: {
     title: 'Systems & Security',
@@ -377,9 +381,9 @@ const skillEvidenceMap = {
   },
   tools: {
     title: 'Tools',
-    text: 'Git/GitHub support source control and project sharing; Wireshark, Snort, FTK Imager, and Autopsy were used in security work; VS Code and Jupyter supported development and analysis.',
-    href: '#projects',
-    label: 'See where the tools were used →'
+    text: 'NexusIT uses Docker, GitHub Actions, Pytest and Playwright for delivery and quality checks, and is deployed on Render with Neon.',
+    href: '#nexusit-project',
+    label: 'See development evidence →'
   }
 };
 const skillCards = [...document.querySelectorAll('.skill-card[data-skill]')];

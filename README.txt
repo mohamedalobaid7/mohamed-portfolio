@@ -18,3 +18,8 @@ Main files:
 - assets/
 
 The certificate previews used on the site intentionally hide sensitive ID numbers.
+
+December 2026 update:
+- Featured NexusIT ITSM & analytics project, real application screenshots and interactive public demo.
+- Updated role explorer, technical evidence, skills, and downloadable one-page CV.
+- Upload the updated HTML, CSS, JS and assets together; no build step is required.

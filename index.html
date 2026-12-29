@@ -122,6 +122,7 @@
           <p>I enjoy turning technical requirements into working solutions. My graduation project combined a React.js
             front end, Python/Flask back end, REST APIs, SQLite, and machine learning in a complete ransomware-analysis
             workflow.</p>
+          <p>I also independently built NexusIT, a bilingual IT service management and analytics platform using React, FastAPI, PostgreSQL, Docker, and Power BI.</p>
           <p>During my Information Security internship at Experts Vision Consulting, I worked with logs, network
             traffic, IDS alerts, digital forensics tools, and built a Flask-based security log analyzer.</p>
         </div>
@@ -147,9 +148,8 @@
       <div class="focus-explorer" aria-live="polite">
         <div class="focus-story">
           <span class="focus-overline" id="focusOverline">Software Development</span>
-          <h3 id="focusTitle">Full-stack foundations with a working end-to-end project.</h3>
-          <p id="focusDescription">Built a React interface connected to a Python/Flask REST API, SQLite persistence, and
-            a machine-learning engine in the graduation project.</p>
+          <h3 id="focusTitle">Full-stack applications, from design to deployment.</h3>
+          <p id="focusDescription">Built NexusIT with React, TypeScript, FastAPI, PostgreSQL and Docker, alongside a full-stack ransomware analysis application using React and Flask.</p>
           <div class="focus-skills" id="focusSkills"></div>
         </div>
         <div class="focus-evidence">
@@ -169,14 +169,14 @@
           aria-label="Show evidence for Programming and Web skills">
           <h3>Programming & Web</h3>
           <div class="chips">
-            <span>Python</span><span>Java</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>PHP</span><span>React.js</span><span>Flask</span><span>REST
+            <span>Python</span><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>HTML</span><span>CSS</span><span>PHP</span><span>React.js</span><span>Flask</span><span>FastAPI</span><span>REST
               APIs</span><span>OOP</span>
           </div>
         </article>
         <article class="skill-card" data-skill="data" tabindex="0" role="button"
           aria-label="Show evidence for Data and Machine Learning skills">
           <h3>Data & ML</h3>
-          <div class="chips"><span>SQL</span><span>SQLite</span><span>Data Analysis</span><span>Feature
+          <div class="chips"><span>SQL</span><span>SQLite</span><span>PostgreSQL</span><span>Data Analysis</span><span>Power BI</span><span>Feature
               Extraction</span><span>Random Forest</span><span>SVM</span><span>Decision Tree</span><span>Model
               Evaluation</span></div>
         </article>
@@ -184,15 +184,15 @@
           aria-label="Show evidence for Systems and Security skills">
           <h3>Systems & Security</h3>
           <div class="chips"><span>Computer Networks</span><span>TCP/IP</span><span>Log Analysis</span><span>Incident
-              Response</span><span>IDS Fundamentals</span><span>Digital Forensics</span><span>Cryptography</span></div>
+              Response</span><span>IDS Fundamentals</span><span>Digital Forensics</span><span>Cryptography</span><span>ITSM</span><span>SLA Management</span><span>RBAC</span></div>
         </article>
         <article class="skill-card" data-skill="tools" tabindex="0" role="button" aria-label="Show evidence for Development &amp; Version Control">
           <h3>Development &amp; Version Control</h3>
-          <div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Vercel</span></div>
+          <div class="chips"><span>Git</span><span>GitHub</span><span>GitHub Actions</span><span>Docker</span><span>Pytest</span><span>Playwright</span><span>VS Code</span><span>Render</span><span>Vercel</span></div>
         </article>
         <article class="skill-card" data-tool-group="analytics-tools" tabindex="0" role="button" aria-label="Show evidence for Data &amp; Analytics Tools">
           <h3>Data &amp; Analytics Tools</h3>
-          <div class="chips"><span>Jupyter Notebook</span><span>MATLAB</span><span>SQLite</span></div>
+          <div class="chips"><span>Jupyter Notebook</span><span>MATLAB</span><span>SQLite</span><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
         </article>
         <article class="skill-card" data-tool-group="it-tools" tabindex="0" role="button" aria-label="Show evidence for IT &amp; Productivity">
           <h3>IT &amp; Productivity</h3>
@@ -220,7 +220,61 @@
         <a class="text-link" href="https://github.com/mohamedalobaid7" target="_blank" rel="noopener">View GitHub ↗</a>
       </div>
       <div class="projects-grid">
-        <article class="project-card featured">
+        <article class="project-card nexusit-card" id="nexusit-project" aria-labelledby="nexusitTitle">
+          <div class="nexusit-gallery" aria-label="NexusIT application screenshots">
+            <figure class="nexusit-shot">
+              <a href="assets/projects/nexusit-workspace.webp" target="_blank" rel="noopener" aria-label="Open the NexusIT service desk screenshot at full size">
+                <img src="assets/projects/nexusit-workspace.webp" alt="NexusIT interactive service desk workspace with ticket creation, service catalog, asset inventory, procurement, and analytics navigation" width="1700" height="792" loading="lazy">
+              </a>
+              <figcaption><span>Interactive service desk</span><a href="assets/projects/nexusit-workspace.webp" target="_blank" rel="noopener">View full size ↗</a></figcaption>
+            </figure>
+            <figure class="nexusit-shot">
+              <a href="assets/projects/nexusit-analytics.webp" target="_blank" rel="noopener" aria-label="Open the NexusIT business intelligence screenshot at full size">
+                <img src="assets/projects/nexusit-analytics.webp" alt="NexusIT business intelligence dashboard showing date filters, SLA coverage, reopen rate, and asset inventory using synthetic data" width="1531" height="648" loading="lazy">
+              </a>
+              <figcaption><span>Business intelligence preview</span><a href="assets/projects/nexusit-analytics.webp" target="_blank" rel="noopener">View full size ↗</a></figcaption>
+            </figure>
+          </div>
+
+          <div class="project-content nexusit-content">
+            <div class="project-meta"><span>Independent Project · 2026</span><span>ITSM · Full Stack · Analytics</span></div>
+            <h3 id="nexusitTitle">NexusIT — Enterprise IT Service Management &amp; Analytics</h3>
+            <p>A bilingual enterprise IT operations simulation for a fictional organization. Built to connect service delivery,
+              asset governance, security, and business intelligence in a single working application.</p>
+            <div class="metric-strip nexusit-metrics" aria-label="Synthetic dataset size">
+              <div><strong>500</strong><span>Employees</span></div>
+              <div><strong>1,500</strong><span>Tickets</span></div>
+              <div><strong>850</strong><span>Assets</span></div>
+            </div>
+            <ul class="project-points">
+              <li>Incident and service requests, ticket lifecycle, service catalog, SLA tracking, assets, and procurement.</li>
+              <li>Role-based access control, audit trails, and protected sessions in the full local application.</li>
+              <li>Operational dashboards, Power BI reporting, advisory AI ticket triage, and workload forecasting.</li>
+              <li>Docker deployment, automated Pytest and Playwright checks, and GitHub Actions CI.</li>
+            </ul>
+            <div class="project-tech">
+              <span>React</span><span>TypeScript</span><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Power BI</span><span>Docker</span><span>GitHub Actions</span>
+            </div>
+            <div class="nexusit-performance">
+              <strong>835 ms → 489 ms</strong>
+              <span>Ticket creation p95 latency in local synthetic load testing; 25 concurrent sessions, 225 sampled API requests, zero sampled errors.</span>
+            </div>
+            <details class="nexusit-details">
+              <summary>Explore architecture &amp; implementation</summary>
+              <div class="nexusit-details-body">
+                <p><strong>Architecture:</strong> React and TypeScript frontend → FastAPI REST API → PostgreSQL. The local application uses Docker Compose and a scheduled worker.</p>
+                <p><strong>Analytics:</strong> SQL-based operational reports and a six-page Power BI report using Power Query and DAX on synthetic records.</p>
+                <p><strong>Validation:</strong> Automated regression and browser tests cover selected workflows. Performance figures are local test observations, not production guarantees.</p>
+              </div>
+            </details>
+            <div class="project-actions">
+              <a class="btn small primary" href="https://nexusit-7afs.onrender.com/" target="_blank" rel="noopener">Live demo ↗</a>
+            </div>
+            <p class="nexusit-demo-note">No account required. Try simulated service workflows in your browser, or explore database-backed reports. Free hosting may take a moment to wake up.</p>
+          </div>
+        </article>
+
+        <article class="project-card featured" id="ransomware-project">
           <div class="project-visual ransomware" aria-hidden="true">
             <div class="terminal-bar"><i></i><i></i><i></i></div>
             <div class="scan-ring"><span>99.45%</span><small>Accuracy</small></div>
@@ -257,7 +311,7 @@
           </div>
         </article>
 
-        <article class="project-card">
+        <article class="project-card" id="security-log-project">
           <div class="project-visual logs" aria-hidden="true">
             <div class="log-window">
               <div class="log-row"><span>21:14</span><b>LOGIN</b><em>SUCCESS</em></div>
@@ -579,12 +633,12 @@
   const grid = document.querySelector('#skills .skill-grid');
   if (!grid) return;
   const evidence = {
-    programming: ['Built a React.js interface connected to a Python/Flask REST API and SQLite database. Developed a Flask-based Security Log Analyzer during the EVC internship.', '#projects', 'View related projects'],
-    data: ['Extracted features from executable files and evaluated Random Forest, SVM and Decision Tree models using five-fold cross-validation. Random Forest achieved 99.45% accuracy.', '#projects', 'View machine learning project'],
-    security: ['Analyzed logs and network traffic, configured and tested Snort IDS rules for ICMP and FTP, and used FTK Imager and Autopsy during the EVC internship.', '#experience', 'View internship experience'],
-    tools: ['Project repositories demonstrate GitHub-based development work. This portfolio is published through Vercel.', '#projects', 'View development projects'],
-    'analytics-tools': ['The graduation project integrates SQLite with a machine learning workflow. Jupyter Notebook and MATLAB are listed among my technical tools.', '#projects', 'View data and ML project'],
-    'it-tools': ['Used Notion to prepare participant certificates for ASME KKU activities. VMware is part of my IT toolset.', '#volunteering', 'View volunteer experience'],
+    programming: ['Built NexusIT with React, TypeScript, FastAPI and PostgreSQL. My graduation project also connects React.js to Python/Flask REST APIs and SQLite.', '#nexusit-project', 'View NexusIT'],
+    data: ['Built Power BI reports and SQL-based operational analytics for NexusIT. In my graduation project, I evaluated Random Forest, SVM and Decision Tree with five-fold cross-validation; Random Forest achieved 99.45% accuracy.', '#nexusit-project', 'View analytics project'],
+    security: ['Implemented role-scoped access control and audit trails in NexusIT. During the EVC internship, analyzed logs and network traffic, tested Snort IDS rules and used FTK Imager and Autopsy.', '#nexusit-project', 'View IT security implementation'],
+    tools: ['Containerized NexusIT with Docker, automated regression and browser checks with Pytest and Playwright, and configured GitHub Actions. The public demo is hosted on Render with Neon PostgreSQL.', '#nexusit-project', 'View development project'],
+    'analytics-tools': ['NexusIT uses PostgreSQL, DAX, Power Query and Power BI for operational reporting. The graduation project integrates SQLite with a machine learning workflow.', '#nexusit-project', 'View analytics project'],
+    'it-tools': ['NexusIT simulates service desk operations, ticket lifecycles and SLA tracking, asset management and procurement. I also used Notion to prepare participant certificates for ASME KKU activities.', '#nexusit-project', 'View IT service management project'],
     'security-tools': ['Used Wireshark, Snort, FTK Imager and Autopsy during the EVC internship for traffic analysis, IDS rules and file examination.', '#experience', 'View internship evidence']
   };
   const cards = [...grid.querySelectorAll('.skill-card[data-skill], .skill-card[data-tool-group]')];
